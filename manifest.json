@@ -1,0 +1,17 @@
+{
+  "name": "Personal Pro Hub",
+  "short_name": "Pro Hub",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#10131a",
+  "description": "Fully personalized dashboard with movable widgets, typed/voice/pen notes, engineering paper, Outlook, Gmail, and Settings-only OSU and OU themes.",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
